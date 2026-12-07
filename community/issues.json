@@ -1,0 +1,142 @@
+[
+  {
+    "id": "01",
+    "title": "Preserve task titles starting with numbers",
+    "label": "good first issue",
+    "effort": "1\u20132 hours",
+    "body_file": "issues/01.md"
+  },
+  {
+    "id": "02",
+    "title": "Expose selected time buttons to screen readers",
+    "label": "good first issue",
+    "effort": "1 hour",
+    "body_file": "issues/02.md"
+  },
+  {
+    "id": "03",
+    "title": "Show feedback when a task edit contains only spaces",
+    "label": "good first issue",
+    "effort": "1 hour",
+    "body_file": "issues/03.md"
+  },
+  {
+    "id": "04",
+    "title": "Add a visible timezone to Telegram reminder forms",
+    "label": "good first issue",
+    "effort": "1\u20132 hours",
+    "body_file": "issues/04.md"
+  },
+  {
+    "id": "05",
+    "title": "Document a keyboard-only first session",
+    "label": "good first issue",
+    "effort": "1\u20132 hours",
+    "body_file": "issues/05.md"
+  },
+  {
+    "id": "06",
+    "title": "Make task row controls easier to use on narrow screens",
+    "label": "good first issue",
+    "effort": "2\u20133 hours",
+    "body_file": "issues/06.md"
+  },
+  {
+    "id": "07",
+    "title": "Add a Traditional Chinese quick-start guide",
+    "label": "good first issue",
+    "effort": "2\u20133 hours",
+    "body_file": "issues/07.md"
+  },
+  {
+    "id": "08",
+    "title": "Add copy-next-step with an accessible fallback",
+    "label": "good first issue",
+    "effort": "2\u20133 hours",
+    "body_file": "issues/08.md"
+  },
+  {
+    "id": "09",
+    "title": "Validate saved task data before rendering",
+    "label": "help wanted",
+    "effort": "4\u20138 hours",
+    "body_file": "issues/09.md"
+  },
+  {
+    "id": "10",
+    "title": "Import an exported task backup with a preview",
+    "label": "help wanted",
+    "effort": "6\u201310 hours",
+    "body_file": "issues/10.md"
+  },
+  {
+    "id": "11",
+    "title": "Undo task deletion within the current session",
+    "label": "help wanted",
+    "effort": "3\u20135 hours",
+    "body_file": "issues/11.md"
+  },
+  {
+    "id": "12",
+    "title": "Keep focus stable when available time or energy changes",
+    "label": "help wanted",
+    "effort": "3\u20135 hours",
+    "body_file": "issues/12.md"
+  },
+  {
+    "id": "13",
+    "title": "Add optional project labels without crowding the focus card",
+    "label": "help wanted",
+    "effort": "4\u20138 hours",
+    "body_file": "issues/13.md"
+  },
+  {
+    "id": "14",
+    "title": "Offer a clearly labelled focus break",
+    "label": "help wanted",
+    "effort": "3\u20135 hours",
+    "body_file": "issues/14.md"
+  },
+  {
+    "id": "15",
+    "title": "Add structured reminder failure recovery",
+    "label": "help wanted",
+    "effort": "4\u20138 hours",
+    "body_file": "issues/15.md"
+  },
+  {
+    "id": "16",
+    "title": "Provide a working n8n preparation-only adapter example",
+    "label": "help wanted",
+    "effort": "1\u20132 days",
+    "body_file": "issues/16.md"
+  },
+  {
+    "id": "17",
+    "title": "Add a preparation-only agent adapter conformance suite",
+    "label": "help wanted",
+    "effort": "1\u20132 days",
+    "body_file": "issues/17.md"
+  },
+  {
+    "id": "18",
+    "title": "Add a secure single-user container deployment example",
+    "label": "help wanted",
+    "effort": "1\u20132 days",
+    "body_file": "issues/18.md"
+  },
+  {
+    "id": "19",
+    "title": "Bound agent response sizes and reject malformed results",
+    "label": "help wanted",
+    "effort": "4\u20138 hours",
+    "body_file": "issues/19.md"
+  },
+  {
+    "id": "20",
+    "title": "Make background polling resilient to abandoned jobs",
+    "label": "help wanted",
+    "effort": "1\u20132 days",
+    "body_file": "issues/20.md"
+  }
+]

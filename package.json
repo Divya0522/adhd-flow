@@ -1,0 +1,17 @@
+{
+  "name": "adhd-flow",
+  "version": "0.4.0",
+  "description": "Find your next step. Keep your place. A focused workspace for anyone with ADHD.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check dist/app.mjs && node --check dist/core.mjs && node --check scripts/serve.mjs && node --check dist/automation.mjs && node --check server/index.mjs && node --check server/engine.mjs && node --check dist/research.mjs",
+    "server": "node --env-file=.env server/index.mjs"
+  }
+}

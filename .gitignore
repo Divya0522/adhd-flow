@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+coverage/
+*.log
+.openai/
+adhd-flow-tasks*.json
+data/
+__pycache__/
+*.pyc

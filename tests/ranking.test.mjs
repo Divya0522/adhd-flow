@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {taskValue,rankTasks,recommend} from '../dist/core.mjs';
+const task=(id,value,extra={})=>({id,value,minutes:15,energy:2,priority:1,...extra});
+test('personal value outranks urgency and original insertion order',()=>{const tasks=[task('small-urgent',1,{priority:3}),task('core',5),task('useful',2)];assert.deepEqual(rankTasks(tasks).map(t=>t.id),['core','useful','small-urgent']);assert.equal(tasks[0].id,'small-urgent')});
+test('unrated and legacy tasks stay below rated tasks without invented values',()=>{const legacy={id:'legacy',minutes:5,energy:1,priority:3};assert.equal(taskValue(legacy),null);assert.deepEqual(rankTasks([legacy,task('rated',1)]).map(t=>t.id),['rated','legacy'])});
+test('urgency breaks equal-value ties and fully equal tasks keep their order',()=>{assert.deepEqual(rankTasks([task('a',4),task('b',4,{priority:3}),task('c',4)]).map(t=>t.id),['b','a','c'])});
+test('core focus remains highest value while next action can fit current capacity',()=>{const tasks=[task('core',5,{minutes:60,energy:3}),task('fits',3,{minutes:5,energy:1})];assert.equal(rankTasks(tasks)[0].id,'core');assert.equal(recommend(tasks,15,1).id,'fits');assert.equal(recommend(tasks,60,3).id,'core')});
+test('completed tasks never become core focus and no-fit fallback preserves value',()=>{const tasks=[task('done',5,{done:true}),task('core',4,{minutes:60}),task('other',2,{minutes:30})];assert.equal(rankTasks(tasks)[0].id,'core');assert.equal(recommend(tasks,1,1).id,'core')});
+test('invalid values remain unrated and single-task cycling still works',()=>{for(const value of [0,6,2.5,'5',NaN,null,undefined])assert.equal(taskValue({value}),null);assert.equal(recommend([task('only',5)],15,2,'only').id,'only')});
